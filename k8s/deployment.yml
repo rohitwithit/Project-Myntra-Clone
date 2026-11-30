@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: myntra
-        image: rohitwithit/myntra:2
+        image: rohitwithit/myntra:3
         ports:
         - containerPort: 3000   # Use port 3000
 
