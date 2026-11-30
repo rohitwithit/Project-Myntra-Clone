@@ -34,7 +34,7 @@ function LogIn() {
                     </Button>
 
                     <Typography className='d-flex justify-content-start mt-4'>
-                        <p style={{ fontSize: '15px',  color: '#707070', textAlign:'left' }}> Have trouble logging in ? 
+                        <p style={{ fontSize: '15px',  color: '#707070', textAlign:'left' }}> Have trouble logging in in website ? 
                             <b style={{ fontSize: '20px', color: '#ff0066', marginLeft: '6px' }}>Get help</b></p>
                     </Typography>
                 </div>
